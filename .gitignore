@@ -1,0 +1,35 @@
+# Dependencies & Cloudflare build artifacts
+node_modules/
+**/node_modules/
+.cloudflare/
+**/.cloudflare/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# OS / Editor / Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# Heavy / internal client documents (kept local only)
+Ho_so_website_TTGDNN_GDTX_Dau_Tieng/
+VanBanPhapLy/
+
+# Keep only final showcase screenshots, ignore intermediate debug captures
+screenshots/*
+!screenshots/final-b-1440.png
+!screenshots/final-b-1920.png
+!screenshots/final-b-hcm.png
+!screenshots/final-b-mobile.png

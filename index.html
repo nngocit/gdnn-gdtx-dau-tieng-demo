@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cổng thông tin điện tử — Trung tâm GDNN–GDTX Dầu Tiếng</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b4690' stroke='%23ffffff' stroke-width='3'/%3E%3Cpath d='M16 37c5-3 12-3 16 1 4-4 11-4 16-1v9c-5-3-12-3-16 1-4-4-11-4-16-1z' fill='%23fff'/%3E%3Cpath d='M32 13l3 8h9l-7 5 3 8-8-5-8 5 3-8-7-5h9z' fill='%23f5c451'/%3E%3C/svg%3E" />
+  <meta name="description" content="Cổng thông tin điện tử Trung tâm Giáo dục nghề nghiệp – Giáo dục thường xuyên Dầu Tiếng, trực thuộc Sở GD&ĐT TP. Hồ Chí Minh." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261228-b1" />
+</head>
+<body data-theme="blue">
+  <!-- FULL-BLEED BACKGROUNDS + SINGLE 1320PX ALIGNED AXIS (.wrap) -->
+  <div class="portal-shell">
+    <!-- 1. TOP UTILITY BAR -->
+    <div class="utility-band">
+      <div class="wrap utility-bar">
+        <a href="#/" class="wordmark" aria-label="Về trang chủ">
+          <span class="wm-main">GDNN–GDTX</span>
+          <span class="wm-sub">DẦU TIẾNG · TP.HCM</span>
+        </a>
+
+        <div class="utility-actions">
+          <form class="hcm-search" id="globalSearchForm" role="search">
+            <label for="globalSearchInput" class="sr-only">Tìm kiếm thông tin, văn bản</label>
+            <input id="globalSearchInput" type="search" placeholder="Tìm tin tức, văn bản, công khai..." />
+            <button type="submit" aria-label="Tìm kiếm">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+          </form>
+          <button type="button" class="theme-toggle-btn" id="themeToggleBtn" title="Chuyển giữa tông Xanh dương – Trắng và Đỏ – Xanh kiểu Sở GD&ĐT TP.HCM">
+            <span class="theme-dot"></span>
+            <span id="themeToggleLabel">Màu: Xanh – Trắng</span>
+          </button>
+          <a href="#/quan-tri" class="cms-top-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Quản trị (Demo)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. INSTITUTIONAL BANNER -->
+    <header class="banner-band">
+      <div class="wrap hcm-banner">
+        <a href="#/" class="banner-brand">
+          <svg class="banner-emblem" viewBox="0 0 96 96" role="img" aria-label="Biểu trưng Trung tâm">
+            <circle cx="48" cy="48" r="45" fill="#08346c" stroke="rgba(255,255,255,0.9)" stroke-width="3"/>
+            <circle cx="48" cy="48" r="39" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.2"/>
+            <path d="M24 55 C31 50, 42 50, 48 56 C54 50, 65 50, 72 55 L72 67 C64 62, 54 62, 48 68 C42 62, 32 62, 24 67 Z" fill="#ffffff"/>
+            <line x1="48" y1="56" x2="48" y2="68" stroke="#08346c" stroke-width="2"/>
+            <path d="M48 20 L52 32 L64 32 L54 39 L58 50 L48 43 L38 50 L42 39 L32 32 L44 32 Z" fill="#f5c451"/>
+            <rect x="33" y="72" width="30" height="4" rx="2" fill="#f5c451"/>
+          </svg>
+          <div class="banner-text">
+            <div class="banner-parent">SỞ GIÁO DỤC VÀ ĐÀO TẠO THÀNH PHỐ HỒ CHÍ MINH</div>
+            <div class="banner-name">TRUNG TÂM GDNN – GDTX DẦU TIẾNG</div>
+            <div class="banner-slogan">Giáo dục thường xuyên · Đào tạo nghề · Kết nối doanh nghiệp · Chuyển đổi số</div>
+          </div>
+        </a>
+        <div class="banner-circles" aria-hidden="true">
+          <div class="b-circle"><img src="assets/hero-campus.jpg" alt="" /></div>
+          <div class="b-circle b-circle-mid"><img src="assets/news-vocational.jpg" alt="" /></div>
+          <div class="b-circle"><img src="assets/news-digital.jpg" alt="" /></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. PRIMARY NAVIGATION (CENTERED, CLEAN, STICKY) -->
+    <nav class="nav-band" aria-label="Menu chính">
+      <div class="wrap hcm-nav">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mainNavList">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          Danh mục
+        </button>
+        <ul class="hcm-nav-list" id="mainNavList">
+          <li class="nav-home"><a href="#/" data-route="/" aria-label="Trang chủ" title="Trang chủ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg>
+          </a></li>
+          <li><a href="#/gioi-thieu" data-route="/gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#/van-ban" data-route="/van-ban">Văn bản</a></li>
+          <li><a href="#/cong-khai" data-route="/cong-khai">Công khai</a></li>
+          <li><a href="#/lich-cong-tac" data-route="/lich-cong-tac">Lịch công tác</a></li>
+          <li><a href="#/tin-tuc" data-route="/tin-tuc">Tin tức</a></li>
+          <li><a href="#/day-va-hoc" data-route="/day-va-hoc">Dạy &amp; học</a></li>
+          <li><a href="#/thu-vien" data-route="/thu-vien">Học liệu số</a></li>
+          <li><a href="#/tuyen-sinh" data-route="/tuyen-sinh">Tuyển sinh</a></li>
+          <li><a href="#/chuyen-doi-so" data-route="/chuyen-doi-so">Chuyển đổi số</a></li>
+          <li><a href="#/cai-cach-hanh-chinh" data-route="/cai-cach-hanh-chinh">CCHC</a></li>
+          <li><a href="#/lien-he" data-route="/lien-he">Liên hệ</a></li>
+        </ul>
+        <button type="button" class="nav-grid-btn" id="sitemapGridBtn" aria-label="Sơ đồ chuyên mục" title="Sơ đồ chuyên mục">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="3" y="3" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="3" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="3" width="4.5" height="4.5" rx="1"/>
+            <rect x="3" y="9.75" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="9.75" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="9.75" width="4.5" height="4.5" rx="1"/>
+            <rect x="3" y="16.5" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="16.5" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="16.5" width="4.5" height="4.5" rx="1"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 4. SUB-TICKER STRIP -->
+    <div class="ticker-band">
+      <div class="wrap sub-ticker">
+        <div class="sub-ticker-date" id="liveDate">Thứ Hai, 28/12/2026</div>
+        <div class="sub-ticker-marquee" id="tickerItems"></div>
+        <div class="sub-ticker-right">
+          <a href="#/lich-cong-tac" class="sub-ticker-link">Lịch công tác tuần →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRINT-ONLY OFFICIAL HEADER -->
+    <div class="wrap print-only-header">
+      <div>
+        <div>SỞ GIÁO DỤC VÀ ĐÀO TẠO TP. HỒ CHÍ MINH</div>
+        <strong>TRUNG TÂM GDNN – GDTX DẦU TIẾNG</strong>
+      </div>
+      <div>
+        <strong>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</strong>
+        <div>Độc lập – Tự do – Hạnh phúc</div>
+      </div>
+    </div>
+
+    <!-- 5. MAIN CONTENT AREA -->
+    <main class="portal-main-area">
+      <div class="wrap" id="appRoot"></div>
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer class="hcm-footer">
+      <div class="footer-nav-band">
+        <nav class="wrap footer-repeat-nav" aria-label="Điều hướng chân trang">
+          <a href="#/">Trang chủ</a>
+          <a href="#/gioi-thieu">Giới thiệu</a>
+          <a href="#/tin-tuc">Tin tức</a>
+          <a href="#/cong-khai">Công khai 5 năm</a>
+          <a href="#/van-ban">Văn bản &amp; Biểu mẫu</a>
+          <a href="#/lich-cong-tac">Lịch công tác</a>
+          <a href="#/tuyen-sinh">Tuyển sinh</a>
+          <a href="#/thu-vien">Học liệu số</a>
+          <a href="#/lien-he">Liên hệ &amp; Góp ý</a>
+          <a href="#/quan-tri">Quản trị Demo</a>
+        </nav>
+      </div>
+      <div class="footer-info-band">
+        <div class="wrap footer-ice-band">
+          <div class="footer-info-left">
+            <div class="footer-org-name">TRUNG TÂM GIÁO DỤC NGHỀ NGHIỆP – GIÁO DỤC THƯỜNG XUYÊN DẦU TIẾNG</div>
+            <div>Cơ quan chủ quản: Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh</div>
+            <div>Địa chỉ: Xã Dầu Tiếng, Thành phố Hồ Chí Minh (bản minh họa)</div>
+            <div>Đầu mối: <strong>Ông Nguyễn Văn Giáp</strong> — Phó Giám đốc phụ trách, kiêm Trưởng Ban Chuyển đổi số</div>
+            <div>Điện thoại: <strong>0941 570 222</strong> · Email: <strong>nguyengiapgdtxdt2024@gmail.com</strong></div>
+          </div>
+          <div class="footer-info-right">
+            <div class="ncsc-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              <div>
+                <strong>An toàn thông tin &amp; Sao lưu</strong>
+                <span>HTTPS · Máy chủ Việt Nam · Sao lưu tách biệt</span>
+              </div>
+            </div>
+            <div class="footer-chips">
+              <span>TT 37/2020/TT-BGDĐT</span>
+              <span>TT 09/2024/TT-BGDĐT</span>
+              <span>Không quảng cáo · Tối ưu 4G</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copy-band">
+        <div class="wrap footer-copyright">
+          <span>© 2026 Bản quyền thuộc <strong>Trung tâm GDNN – GDTX Dầu Tiếng</strong> · <span class="cr-domain">hcm.edu.vn / edu.vn</span></span>
+          <span>Bản Demo giao diện phục vụ khảo sát, tư vấn và báo giá (Dữ liệu minh họa)</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Chi tiết</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data.js?v=20261228-b1"></script>
+  <script src="app.js?v=20261228-b1"></script>
+</body>
+</html>
